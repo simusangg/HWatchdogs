@@ -60,11 +60,6 @@
    "price": "AU$8,070",
    "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAA/"
   },
-  "H075240CKAQ": {
-   "name": "2424 29 Bag",
-   "price": "AU$18,565",
-   "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CKAQ/"
-  },
   "H085871CKAF": {
    "name": "P Tit Arcon Bag",
    "price": "AU$8,730",
@@ -135,11 +130,6 @@
    "price": "AU$14,255",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CCAB/"
   },
-  "H069426CKFI": {
-   "name": "Evelyne 16 Amazone Bag",
-   "price": "AU$3,870",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-amazone-bag-H069426CKFI/"
-  },
   "H087934CKAA": {
    "name": "Neo Garden Voyage 41 Bredies Bag",
    "price": "AU$14,590",
@@ -199,6 +189,16 @@
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,940",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H084283CKAI/"
+  },
+  "H082153CKAI": {
+   "name": "2424 21 Bag",
+   "price": "AU$17,020",
+   "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKAI/"
+  },
+  "H071205CK89": {
+   "name": "Roulis Mini Bag",
+   "price": "AU$15,805",
+   "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
   }
  },
  "blocked": false
