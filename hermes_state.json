@@ -155,11 +155,6 @@
    "price": "AU$22,100",
    "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
   },
-  "H079091CKBI": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBI/"
-  },
   "H087119CKAA": {
    "name": "Jypsiere Mini Toile And Cuir Bag",
    "price": "AU$14,255",
@@ -199,6 +194,11 @@
    "name": "2424 29 Bag",
    "price": "AU$18,565",
    "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CKAE/"
+  },
+  "H087953CKAG": {
+   "name": "Double Longe Bag",
+   "price": "AU$10,830",
+   "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
   }
  },
  "blocked": false
