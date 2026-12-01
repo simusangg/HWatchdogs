@@ -85,6 +85,11 @@
    "price": "AU$11,715",
    "url": "https://www.hermes.com/au/en/product/hermes-geta-slim-bag-H086918CCAA/"
   },
+  "H048490CA37": {
+   "name": "Jige Elan 29 Clutch",
+   "price": "AU$8,070",
+   "url": "https://www.hermes.com/au/en/product/jige-elan-29-clutch-H048490CA37/"
+  },
   "H087032CPAB": {
    "name": "Arcon Slim Bag",
    "price": "AU$9,285",
@@ -105,6 +110,26 @@
    "price": "AU$17,020",
    "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKBT/"
   },
+  "H085055CKAA": {
+   "name": "Medor Bag",
+   "price": "AU$18,015",
+   "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
+  },
+  "H088632CK34": {
+   "name": "Lindy Ii Mini Bag",
+   "price": "AU$15,470",
+   "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H088632CK34/"
+  },
+  "H060991CP2D": {
+   "name": "Picotin Lock 22 Bag",
+   "price": "AU$6,520",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CP2D/"
+  },
+  "H085945CKCH": {
+   "name": "Evelyne 16 Amazone Bag",
+   "price": "AU$3,870",
+   "url": "https://www.hermes.com/au/en/product/evelyne-16-amazone-bag-H085945CKCH/"
+  },
   "H087987CK18": {
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,535",
@@ -114,6 +139,11 @@
    "name": "Jypsiere Mini Toile And Cuir Bag",
    "price": "AU$14,255",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CCAB/"
+  },
+  "H069426CKFI": {
+   "name": "Evelyne 16 Amazone Bag",
+   "price": "AU$3,870",
+   "url": "https://www.hermes.com/au/en/product/evelyne-16-amazone-bag-H069426CKFI/"
   },
   "H087934CKAA": {
    "name": "Neo Garden Voyage 41 Bredies Bag",
@@ -145,6 +175,11 @@
    "price": "AU$22,100",
    "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
   },
+  "H079091CKBI": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBI/"
+  },
   "H087119CKAA": {
    "name": "Jypsiere Mini Toile And Cuir Bag",
    "price": "AU$14,255",
@@ -159,16 +194,6 @@
    "name": "Jypsiere Mini Bag",
    "price": "AU$15,140",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC37/"
-  },
-  "H084283CKAI": {
-   "name": "Hermes Videpoches Bag",
-   "price": "AU$5,940",
-   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H084283CKAI/"
-  },
-  "H071205CK89": {
-   "name": "Roulis Mini Bag",
-   "price": "AU$15,805",
-   "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
   }
  },
  "blocked": false
