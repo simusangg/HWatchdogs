@@ -115,20 +115,10 @@
    "price": "AU$18,015",
    "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
   },
-  "H088632CK34": {
-   "name": "Lindy Ii Mini Bag",
-   "price": "AU$15,470",
-   "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H088632CK34/"
-  },
   "H060991CP2D": {
    "name": "Picotin Lock 22 Bag",
    "price": "AU$6,520",
    "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CP2D/"
-  },
-  "H085945CKCH": {
-   "name": "Evelyne 16 Amazone Bag",
-   "price": "AU$3,870",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-amazone-bag-H085945CKCH/"
   },
   "H087987CK18": {
    "name": "Hermes Videpoches Bag",
@@ -194,6 +184,16 @@
    "name": "Jypsiere Mini Bag",
    "price": "AU$15,140",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC37/"
+  },
+  "H079091CKAR": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAR/"
+  },
+  "H084283CKAI": {
+   "name": "Hermes Videpoches Bag",
+   "price": "AU$5,940",
+   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H084283CKAI/"
   }
  },
  "blocked": false
