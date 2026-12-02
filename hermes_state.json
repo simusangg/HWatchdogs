@@ -155,11 +155,6 @@
    "price": "AU$15,495",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   },
-  "H060991CP2D": {
-   "name": "Picotin Lock 22 Bag",
-   "price": "AU$6,520",
-   "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CP2D/"
-  },
   "H082141CKAC": {
    "name": "2424 21 Bag",
    "price": "AU$17,020",
@@ -199,6 +194,11 @@
    "name": "Evelyne Iii 29 Bag",
    "price": "AU$6,965",
    "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H085942CCAC/"
+  },
+  "H085760CKAE": {
+   "name": "Hermes Videpoches Bag",
+   "price": "AU$6,845",
+   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H085760CKAE/"
   }
  },
  "blocked": false
