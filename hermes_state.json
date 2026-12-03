@@ -160,6 +160,11 @@
    "price": "AU$8,070",
    "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
   },
+  "H072069CKBK": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,640",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H072069CKBK/"
+  },
   "H056277CP85": {
    "name": "Evelyne Iii 29 Bag",
    "price": "AU$6,745",
@@ -194,11 +199,6 @@
    "name": "Neo Garden Voyage 41 Bredies Bag",
    "price": "AU$14,590",
    "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
-  },
-  "H085942CCAC": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,965",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H085942CCAC/"
   }
  },
  "blocked": false
