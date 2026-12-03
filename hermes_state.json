@@ -135,6 +135,11 @@
    "price": "AU$8,510",
    "url": "https://www.hermes.com/au/en/product/p-tit-arcon-toile-and-cuir-bag-H086394CKAA/"
   },
+  "H082153CKBT": {
+   "name": "2424 21 Bag",
+   "price": "AU$17,020",
+   "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKBT/"
+  },
   "H085055CKAA": {
    "name": "Medor Bag",
    "price": "AU$18,015",
@@ -194,11 +199,6 @@
    "name": "Hermes Videpoches Bag",
    "price": "AU$6,845",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H085760CKAE/"
-  },
-  "H087080CK18": {
-   "name": "Evelyne 16 Sellier Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK18/"
   }
  },
  "blocked": false
