@@ -140,11 +140,6 @@
    "price": "AU$8,070",
    "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
   },
-  "H072069CKBK": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,640",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H072069CKBK/"
-  },
   "H056277CP85": {
    "name": "Evelyne Iii 29 Bag",
    "price": "AU$6,745",
@@ -159,11 +154,6 @@
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,535",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
-  },
-  "H085955CKAD": {
-   "name": "Lindy Ii Mini Bag",
-   "price": "AU$16,690",
-   "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085955CKAD/"
   },
   "H087934CKAA": {
    "name": "Neo Garden Voyage 41 Bredies Bag",
@@ -199,6 +189,16 @@
    "name": "Faubourg Express Bag",
    "price": "AU$17,460",
    "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
+  },
+  "H088004CC7U": {
+   "name": "Jypsiere Mini Bag",
+   "price": "AU$15,140",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
+  },
+  "H087080CK89": {
+   "name": "Evelyne 16 Sellier Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
   }
  },
  "blocked": false
