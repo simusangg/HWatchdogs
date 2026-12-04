@@ -190,15 +190,15 @@
    "price": "AU$5,970",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
   },
-  "H087080CK18": {
-   "name": "Evelyne 16 Sellier Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK18/"
-  },
   "H086409CK89": {
    "name": "Faubourg Express Bag",
    "price": "AU$17,460",
    "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
+  },
+  "H088004CC7U": {
+   "name": "Jypsiere Mini Bag",
+   "price": "AU$15,140",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
   }
  },
  "blocked": false
