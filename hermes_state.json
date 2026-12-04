@@ -1,10 +1,5 @@
 {
  "products": {
-  "H087119CKAA": {
-   "name": "Jypsiere Mini Toile And Cuir Bag",
-   "price": "AU$14,255",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CKAA/"
-  },
   "H087953CKAG": {
    "name": "Double Longe Bag",
    "price": "AU$10,830",
@@ -25,20 +20,10 @@
    "price": "AU$12,710",
    "url": "https://www.hermes.com/au/en/product/in-the-loop-plush-belt-bag-H084987CKAB/"
   },
-  "H048263CK3Q": {
-   "name": "Plume Mini Bag",
-   "price": "AU$12,270",
-   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
-  },
   "H087953CKAF": {
    "name": "Double Longe Bag",
    "price": "AU$10,830",
    "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
-  },
-  "H084274CK7G": {
-   "name": "Hermes In The Loop 18 Bag",
-   "price": "AU$8,400",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CK7G/"
   },
   "H085741CK89": {
    "name": "Neo Medor Clutch",
@@ -60,11 +45,6 @@
    "price": "AU$13,485",
    "url": "https://www.hermes.com/au/en/product/le-petit-sac-bag-H087968CC89/"
   },
-  "H085871CKAD": {
-   "name": "P Tit Arcon Bag",
-   "price": "AU$8,730",
-   "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085871CKAD/"
-  },
   "H087972CKAB": {
    "name": "Bridon Bag",
    "price": "AU$21,220",
@@ -75,15 +55,10 @@
    "price": "AU$13,040",
    "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
   },
-  "H079091CKAR": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAR/"
-  },
-  "H048263CK18": {
+  "H048263CKI8": {
    "name": "Plume Mini Bag",
    "price": "AU$12,270",
-   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
+   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CKI8/"
   },
   "H088537CKAA": {
    "name": "Bel Il Bag",
@@ -105,10 +80,10 @@
    "price": "AU$8,070",
    "url": "https://www.hermes.com/au/en/product/jige-elan-29-clutch-H048490CA37/"
   },
-  "H088004CC37": {
-   "name": "Jypsiere Mini Bag",
-   "price": "AU$15,140",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC37/"
+  "H070510CP37": {
+   "name": "Roulis Mini Bag",
+   "price": "AU$15,360",
+   "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H070510CP37/"
   },
   "H087025CC34": {
    "name": "Petit Tour 34 Bag",
@@ -140,15 +115,15 @@
    "price": "AU$18,015",
    "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
   },
+  "H088004CC18": {
+   "name": "Jypsiere Mini Bag",
+   "price": "AU$15,140",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC18/"
+  },
   "H083189CKBM": {
    "name": "Picotin Lock 18 Pocket Bag",
    "price": "AU$7,405",
    "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
-  },
-  "H085871CKAF": {
-   "name": "P Tit Arcon Bag",
-   "price": "AU$8,730",
-   "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085871CKAF/"
   },
   "H085751CKAA": {
    "name": "Seau Mousqueton Bag",
@@ -180,11 +155,6 @@
    "price": "AU$5,535",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
   },
-  "H087119CCAB": {
-   "name": "Jypsiere Mini Toile And Cuir Bag",
-   "price": "AU$14,255",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CCAB/"
-  },
   "H087934CKAA": {
    "name": "Neo Garden Voyage 41 Bredies Bag",
    "price": "AU$14,590",
@@ -199,6 +169,36 @@
    "name": "Neo Garden Voyage 41 Bredies Bag",
    "price": "AU$14,590",
    "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
+  },
+  "H085942CCAC": {
+   "name": "Evelyne Iii 29 Bag",
+   "price": "AU$6,965",
+   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H085942CCAC/"
+  },
+  "H085760CKAE": {
+   "name": "Hermes Videpoches Bag",
+   "price": "AU$6,845",
+   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H085760CKAE/"
+  },
+  "H086559CK80": {
+   "name": "Plume Mini Bag",
+   "price": "AU$12,490",
+   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H086559CK80/"
+  },
+  "H084267CCAH": {
+   "name": "Herbag Zip 31 Laque Bag",
+   "price": "AU$5,970",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
+  },
+  "H087080CK18": {
+   "name": "Evelyne 16 Sellier Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK18/"
+  },
+  "H086409CK89": {
+   "name": "Faubourg Express Bag",
+   "price": "AU$17,460",
+   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
   }
  },
  "blocked": false
