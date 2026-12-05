@@ -55,11 +55,6 @@
    "price": "AU$13,040",
    "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
   },
-  "H048263CKI8": {
-   "name": "Plume Mini Bag",
-   "price": "AU$12,270",
-   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CKI8/"
-  },
   "H088537CKAA": {
    "name": "Bel Il Bag",
    "price": "AU$8,070",
@@ -199,6 +194,11 @@
    "name": "Evelyne 16 Sellier Bag",
    "price": "AU$6,080",
    "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
+  },
+  "H087080CC37": {
+   "name": "Evelyne 16 Sellier Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
   }
  },
  "blocked": false
