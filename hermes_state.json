@@ -5,11 +5,6 @@
    "price": "AU$10,830",
    "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
   },
-  "H082153CKAI": {
-   "name": "2424 21 Bag",
-   "price": "AU$17,020",
-   "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKAI/"
-  },
   "H087095CK37": {
    "name": "Plume 28 Bag",
    "price": "AU$17,460",
@@ -199,6 +194,11 @@
    "name": "Evelyne 16 Sellier Bag",
    "price": "AU$6,080",
    "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
+  },
+  "H086707CAAF": {
+   "name": "Neo Double Sens 35 Bicolor Bag",
+   "price": "AU$8,955",
+   "url": "https://www.hermes.com/au/en/product/neo-double-sens-35-bicolor-bag-H086707CAAF/"
   }
  },
  "blocked": false
