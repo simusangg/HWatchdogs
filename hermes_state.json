@@ -15,6 +15,11 @@
    "price": "AU$12,710",
    "url": "https://www.hermes.com/au/en/product/in-the-loop-plush-belt-bag-H084987CKAB/"
   },
+  "H048263CK3Q": {
+   "name": "Plume Mini Bag",
+   "price": "AU$12,270",
+   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
+  },
   "H087953CKAF": {
    "name": "Double Longe Bag",
    "price": "AU$10,830",
@@ -49,6 +54,16 @@
    "name": "Hermes Della Cavalleria Elan Bag",
    "price": "AU$13,040",
    "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
+  },
+  "H056277CK18": {
+   "name": "Evelyne Iii 29 Bag",
+   "price": "AU$6,745",
+   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
+  },
+  "H048263CK18": {
+   "name": "Plume Mini Bag",
+   "price": "AU$12,270",
+   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
   },
   "H088537CKAA": {
    "name": "Bel Il Bag",
@@ -85,6 +100,16 @@
    "price": "AU$9,285",
    "url": "https://www.hermes.com/au/en/product/arcon-slim-bag-H087032CPAB/"
   },
+  "H056277CK37": {
+   "name": "Evelyne Iii 29 Bag",
+   "price": "AU$6,745",
+   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
+  },
+  "H060950CK55": {
+   "name": "Lindy 26 Bag",
+   "price": "AU$17,130",
+   "url": "https://www.hermes.com/au/en/product/lindy-26-bag-H060950CK55/"
+  },
   "H069573CKDO": {
    "name": "Garden Party 30 Bag",
    "price": "AU$5,040",
@@ -120,15 +145,20 @@
    "price": "AU$15,495",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   },
+  "H056289CPP5": {
+   "name": "Picotin Lock 18 Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CPP5/"
+  },
   "H088537CKAB": {
    "name": "Bel Il Bag",
    "price": "AU$8,070",
    "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
   },
-  "H056277CP85": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,745",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CP85/"
+  "H072069CKBK": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,640",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H072069CKBK/"
   },
   "H087970CT37": {
    "name": "Mallette Bag",
@@ -139,6 +169,11 @@
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,535",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
+  },
+  "H085955CKAD": {
+   "name": "Lindy Ii Mini Bag",
+   "price": "AU$16,690",
+   "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085955CKAD/"
   },
   "H087934CKAA": {
    "name": "Neo Garden Voyage 41 Bredies Bag",
@@ -155,11 +190,6 @@
    "price": "AU$14,590",
    "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
   },
-  "H085942CCAC": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,965",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H085942CCAC/"
-  },
   "H085760CKAE": {
    "name": "Hermes Videpoches Bag",
    "price": "AU$6,845",
@@ -169,36 +199,6 @@
    "name": "Herbag Zip 31 Laque Bag",
    "price": "AU$5,970",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
-  },
-  "H086409CK89": {
-   "name": "Faubourg Express Bag",
-   "price": "AU$17,460",
-   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
-  },
-  "H088004CC7U": {
-   "name": "Jypsiere Mini Bag",
-   "price": "AU$15,140",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
-  },
-  "H087080CK89": {
-   "name": "Evelyne 16 Sellier Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
-  },
-  "H087080CC37": {
-   "name": "Evelyne 16 Sellier Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
-  },
-  "H086707CAAF": {
-   "name": "Neo Double Sens 35 Bicolor Bag",
-   "price": "AU$8,955",
-   "url": "https://www.hermes.com/au/en/product/neo-double-sens-35-bicolor-bag-H086707CAAF/"
-  },
-  "H084283CKAI": {
-   "name": "Hermes Videpoches Bag",
-   "price": "AU$5,940",
-   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H084283CKAI/"
   }
  },
  "blocked": false
