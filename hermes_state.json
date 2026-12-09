@@ -110,11 +110,6 @@
    "price": "AU$9,175",
    "url": "https://www.hermes.com/au/en/product/steeple-28-bag-H083610CKAA/"
   },
-  "H087080CC37": {
-   "name": "Evelyne 16 Sellier Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
-  },
   "H087953CKAG": {
    "name": "Double Longe Bag",
    "price": "AU$10,830",
@@ -194,6 +189,16 @@
    "name": "Picotin Lock 18 Pocket Bag",
    "price": "AU$7,405",
    "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
+  },
+  "H085751CKAA": {
+   "name": "Seau Mousqueton Bag",
+   "price": "AU$15,495",
+   "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
+  },
+  "H060991CKV8": {
+   "name": "Picotin Lock 22 Bag",
+   "price": "AU$6,520",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CKV8/"
   }
  },
  "blocked": false
