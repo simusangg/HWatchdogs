@@ -180,11 +180,6 @@
    "price": "AU$5,040",
    "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H069573CKDO/"
   },
-  "H079091CKAG": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
-  },
   "H083189CKBM": {
    "name": "Picotin Lock 18 Pocket Bag",
    "price": "AU$7,405",
@@ -199,6 +194,11 @@
    "name": "P Tit Arcon Bag",
    "price": "AU$8,730",
    "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
+  },
+  "H056289CKK6": {
+   "name": "Picotin Lock 18 Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKK6/"
   }
  },
  "blocked": false
