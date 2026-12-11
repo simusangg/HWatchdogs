@@ -1,5 +1,10 @@
 {
  "products": {
+  "H087119CKAA": {
+   "name": "Jypsiere Mini Toile And Cuir Bag",
+   "price": "AU$14,255",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CKAA/"
+  },
   "H088004CC7U": {
    "name": "Jypsiere Mini Bag",
    "price": "AU$15,140",
@@ -145,11 +150,6 @@
    "price": "AU$8,400",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
   },
-  "H088004CC18": {
-   "name": "Jypsiere Mini Bag",
-   "price": "AU$15,140",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC18/"
-  },
   "H056277CK18": {
    "name": "Evelyne Iii 29 Bag",
    "price": "AU$6,745",
@@ -175,6 +175,11 @@
    "price": "AU$12,270",
    "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
   },
+  "H088004CC55": {
+   "name": "Jypsiere Mini Bag",
+   "price": "AU$15,140",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
+  },
   "H069573CKDO": {
    "name": "Garden Party 30 Bag",
    "price": "AU$5,040",
@@ -194,11 +199,6 @@
    "name": "Seau Mousqueton Bag",
    "price": "AU$15,495",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
-  },
-  "H085668CKAY": {
-   "name": "P Tit Arcon Bag",
-   "price": "AU$8,730",
-   "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
   }
  },
  "blocked": false
