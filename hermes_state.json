@@ -20,11 +20,6 @@
    "price": "AU$18,015",
    "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
   },
-  "H075240CKAE": {
-   "name": "2424 29 Bag",
-   "price": "AU$18,565",
-   "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CKAE/"
-  },
   "H086409CK89": {
    "name": "Faubourg Express Bag",
    "price": "AU$17,460",
@@ -64,11 +59,6 @@
    "name": "Bel Il Bag",
    "price": "AU$8,070",
    "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAA/"
-  },
-  "H048490CA37": {
-   "name": "Jige Elan 29 Clutch",
-   "price": "AU$8,070",
-   "url": "https://www.hermes.com/au/en/product/jige-elan-29-clutch-H048490CA37/"
   },
   "H056277CK37": {
    "name": "Evelyne Iii 29 Bag",
@@ -179,6 +169,16 @@
    "name": "Herbag Zip 31 Bag",
    "price": "AU$5,395",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
+  },
+  "H075240CCAE": {
+   "name": "2424 29 Bag",
+   "price": "AU$18,565",
+   "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CCAE/"
+  },
+  "H086410CK18": {
+   "name": "Faubourg Express Bag",
+   "price": "AU$17,020",
+   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
   },
   "H083189CKBM": {
    "name": "Picotin Lock 18 Pocket Bag",
