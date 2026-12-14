@@ -165,6 +165,11 @@
    "price": "AU$12,270",
    "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
   },
+  "H084274CKBW": {
+   "name": "Hermes In The Loop 18 Bag",
+   "price": "AU$8,400",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
+  },
   "H088004CC55": {
    "name": "Jypsiere Mini Bag",
    "price": "AU$15,140",
@@ -190,10 +195,10 @@
    "price": "AU$15,495",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   },
-  "H056289CP2D": {
-   "name": "Picotin Lock 18 Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CP2D/"
+  "H085668CKAY": {
+   "name": "P Tit Arcon Bag",
+   "price": "AU$8,730",
+   "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
   }
  },
  "blocked": false
