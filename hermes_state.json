@@ -10,11 +10,6 @@
    "price": "AU$14,255",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CKAA/"
   },
-  "H079091CKAG": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
-  },
   "H084116CCAB": {
    "name": "Hermes In The Loop 23 Bag",
    "price": "AU$8,955",
@@ -44,11 +39,6 @@
    "name": "Jypsiere Mini Bag",
    "price": "AU$15,140",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
-  },
-  "H084267CCAH": {
-   "name": "Herbag Zip 31 Laque Bag",
-   "price": "AU$5,970",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
   },
   "H085055CKAA": {
    "name": "Medor Bag",
@@ -180,10 +170,20 @@
    "price": "AU$15,140",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
   },
+  "H079091CKBZ": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBZ/"
+  },
   "H069573CKDO": {
    "name": "Garden Party 30 Bag",
    "price": "AU$5,040",
    "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H069573CKDO/"
+  },
+  "H078971CKBZ": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
   },
   "H086410CK18": {
    "name": "Faubourg Express Bag",
