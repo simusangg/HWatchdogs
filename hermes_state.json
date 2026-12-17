@@ -1,5 +1,10 @@
 {
  "products": {
+  "H069523CKCC": {
+   "name": "Halzan Mini Bag",
+   "price": "AU$9,945",
+   "url": "https://www.hermes.com/au/en/product/halzan-mini-bag-H069523CKCC/"
+  },
   "H088537CKAA": {
    "name": "Bel Il Bag",
    "price": "AU$8,070",
@@ -165,10 +170,20 @@
    "price": "AU$8,400",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
   },
+  "H051551CKCV": {
+   "name": "Garden Party 30 Bag",
+   "price": "AU$5,040",
+   "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H051551CKCV/"
+  },
   "H088004CC55": {
    "name": "Jypsiere Mini Bag",
    "price": "AU$15,140",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
+  },
+  "H060991CC37": {
+   "name": "Picotin Lock 22 Bag",
+   "price": "AU$6,520",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CC37/"
   },
   "H079091CKBZ": {
    "name": "Herbag Zip 31 Bag",
@@ -184,21 +199,6 @@
    "name": "Herbag Zip 31 Bag",
    "price": "AU$5,395",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
-  },
-  "H086410CK18": {
-   "name": "Faubourg Express Bag",
-   "price": "AU$17,020",
-   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
-  },
-  "H083189CKBM": {
-   "name": "Picotin Lock 18 Pocket Bag",
-   "price": "AU$7,405",
-   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
-  },
-  "H085751CKAA": {
-   "name": "Seau Mousqueton Bag",
-   "price": "AU$15,495",
-   "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   }
  },
  "blocked": false
