@@ -5,6 +5,41 @@
    "price": "AU$9,945",
    "url": "https://www.hermes.com/au/en/product/halzan-mini-bag-H069523CKCC/"
   },
+  "H088004CC55": {
+   "name": "Jypsiere Mini Bag",
+   "price": "AU$15,140",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
+  },
+  "H048263CK3Q": {
+   "name": "Plume Mini Bag",
+   "price": "AU$12,270",
+   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
+  },
+  "H056289CKS3": {
+   "name": "Picotin Lock 18 Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKS3/"
+  },
+  "H060950CK6U": {
+   "name": "Lindy 26 Bag",
+   "price": "AU$17,130",
+   "url": "https://www.hermes.com/au/en/product/lindy-26-bag-H060950CK6U/"
+  },
+  "H056289CKK6": {
+   "name": "Picotin Lock 18 Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKK6/"
+  },
+  "H085668CKAY": {
+   "name": "P Tit Arcon Bag",
+   "price": "AU$8,730",
+   "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
+  },
+  "H083610CKAA": {
+   "name": "Steeple 28 Bag",
+   "price": "AU$9,175",
+   "url": "https://www.hermes.com/au/en/product/steeple-28-bag-H083610CKAA/"
+  },
   "H088537CKAA": {
    "name": "Bel Il Bag",
    "price": "AU$8,070",
@@ -20,11 +55,6 @@
    "price": "AU$8,955",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-23-bag-H084116CCAB/"
   },
-  "H083610CKAA": {
-   "name": "Steeple 28 Bag",
-   "price": "AU$9,175",
-   "url": "https://www.hermes.com/au/en/product/steeple-28-bag-H083610CKAA/"
-  },
   "H086394CKAA": {
    "name": "P Tit Arcon Toile And Cuir Bag",
    "price": "AU$8,510",
@@ -39,6 +69,56 @@
    "name": "2424 21 Bag",
    "price": "AU$20,225",
    "url": "https://www.hermes.com/au/en/product/2424-21-bag-H085849CCAB/"
+  },
+  "H087970CT37": {
+   "name": "Mallette Bag",
+   "price": "AU$15,695",
+   "url": "https://www.hermes.com/au/en/product/mallette-bag-H087970CT37/"
+  },
+  "H056277CK37": {
+   "name": "Evelyne Iii 29 Bag",
+   "price": "AU$6,745",
+   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
+  },
+  "H048263CK18": {
+   "name": "Plume Mini Bag",
+   "price": "AU$12,270",
+   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
+  },
+  "H082153CCBH": {
+   "name": "2424 21 Bag",
+   "price": "AU$17,020",
+   "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CCBH/"
+  },
+  "H087972CKAB": {
+   "name": "Bridon Bag",
+   "price": "AU$21,220",
+   "url": "https://www.hermes.com/au/en/product/bridon-bag-H087972CKAB/"
+  },
+  "H079091CKBZ": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBZ/"
+  },
+  "H086410CK18": {
+   "name": "Faubourg Express Bag",
+   "price": "AU$17,020",
+   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
+  },
+  "H084658CK18": {
+   "name": "Hermes Della Cavalleria Elan Bag",
+   "price": "AU$13,040",
+   "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
+  },
+  "H084274CKBW": {
+   "name": "Hermes In The Loop 18 Bag",
+   "price": "AU$8,400",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
+  },
+  "H056277CK18": {
+   "name": "Evelyne Iii 29 Bag",
+   "price": "AU$6,745",
+   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
   },
   "H088004CC7U": {
    "name": "Jypsiere Mini Bag",
@@ -95,10 +175,10 @@
    "price": "AU$11,935",
    "url": "https://www.hermes.com/au/en/product/jige-elan-29-touch-clutch-H076258CAAA/"
   },
-  "H056277CK37": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,745",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
+  "H056275CK89": {
+   "name": "Evelyne Iii 33 Bag",
+   "price": "AU$7,405",
+   "url": "https://www.hermes.com/au/en/product/evelyne-iii-33-bag-H056275CK89/"
   },
   "H087025CC34": {
    "name": "Petit Tour 34 Bag",
@@ -110,11 +190,6 @@
    "price": "AU$11,715",
    "url": "https://www.hermes.com/au/en/product/hermes-geta-slim-bag-H086918CCAA/"
   },
-  "H087970CT37": {
-   "name": "Mallette Bag",
-   "price": "AU$15,695",
-   "url": "https://www.hermes.com/au/en/product/mallette-bag-H087970CT37/"
-  },
   "H087953CKAG": {
    "name": "Double Longe Bag",
    "price": "AU$10,830",
@@ -124,81 +199,6 @@
    "name": "Plume 28 Bag",
    "price": "AU$17,460",
    "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
-  },
-  "H078971CKCV": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
-  },
-  "H087953CKAF": {
-   "name": "Double Longe Bag",
-   "price": "AU$10,830",
-   "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
-  },
-  "H084987CKAB": {
-   "name": "Hermes In The Loop Plush Belt Bag",
-   "price": "AU$12,710",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
-  },
-  "H056277CK18": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,745",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
-  },
-  "H048263CK18": {
-   "name": "Plume Mini Bag",
-   "price": "AU$12,270",
-   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
-  },
-  "H087972CKAB": {
-   "name": "Bridon Bag",
-   "price": "AU$21,220",
-   "url": "https://www.hermes.com/au/en/product/bridon-bag-H087972CKAB/"
-  },
-  "H084658CK18": {
-   "name": "Hermes Della Cavalleria Elan Bag",
-   "price": "AU$13,040",
-   "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
-  },
-  "H048263CK3Q": {
-   "name": "Plume Mini Bag",
-   "price": "AU$12,270",
-   "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
-  },
-  "H084274CKBW": {
-   "name": "Hermes In The Loop 18 Bag",
-   "price": "AU$8,400",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
-  },
-  "H088004CC55": {
-   "name": "Jypsiere Mini Bag",
-   "price": "AU$15,140",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
-  },
-  "H079091CKBZ": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBZ/"
-  },
-  "H069573CKDO": {
-   "name": "Garden Party 30 Bag",
-   "price": "AU$5,040",
-   "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H069573CKDO/"
-  },
-  "H078971CKBZ": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
-  },
-  "H086410CK18": {
-   "name": "Faubourg Express Bag",
-   "price": "AU$17,020",
-   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
-  },
-  "H083189CKBM": {
-   "name": "Picotin Lock 18 Pocket Bag",
-   "price": "AU$7,405",
-   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
   }
  },
  "blocked": false
