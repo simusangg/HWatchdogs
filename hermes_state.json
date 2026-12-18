@@ -194,7 +194,12 @@
    "name": "Double Longe Bag",
    "price": "AU$10,830",
    "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
+  },
+  "H087095CK37": {
+   "name": "Plume 28 Bag",
+   "price": "AU$17,460",
+   "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
   }
  },
- "blocked": true
+ "blocked": false
 }
