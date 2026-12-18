@@ -125,11 +125,6 @@
    "price": "AU$18,015",
    "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
   },
-  "H085414CCAF": {
-   "name": "Herbag Zip 20 Bag",
-   "price": "AU$4,885",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-20-bag-H085414CCAF/"
-  },
   "H086409CK89": {
    "name": "Faubourg Express Bag",
    "price": "AU$17,460",
@@ -199,6 +194,11 @@
    "name": "Plume 28 Bag",
    "price": "AU$17,460",
    "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
+  },
+  "H078971CKCV": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
   }
  },
  "blocked": false
