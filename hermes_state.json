@@ -80,11 +80,6 @@
    "price": "AU$12,270",
    "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
   },
-  "H082153CCBH": {
-   "name": "2424 21 Bag",
-   "price": "AU$17,020",
-   "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CCBH/"
-  },
   "H087972CKAB": {
    "name": "Bridon Bag",
    "price": "AU$21,220",
@@ -199,6 +194,11 @@
    "name": "Herbag Zip 31 Bag",
    "price": "AU$5,395",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+  },
+  "H087953CKAF": {
+   "name": "Double Longe Bag",
+   "price": "AU$10,830",
+   "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
   }
  },
  "blocked": false
