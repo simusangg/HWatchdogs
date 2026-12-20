@@ -15,11 +15,6 @@
    "price": "AU$12,270",
    "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
   },
-  "H056289CKS3": {
-   "name": "Picotin Lock 18 Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKS3/"
-  },
   "H085668CKAY": {
    "name": "P Tit Arcon Bag",
    "price": "AU$8,730",
@@ -199,6 +194,11 @@
    "name": "Hermes In The Loop Plush Belt Bag",
    "price": "AU$12,710",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
+  },
+  "H086955CK89": {
+   "name": "Sanglons Clutch",
+   "price": "AU$14,920",
+   "url": "https://www.hermes.com/au/en/product/sanglons-clutch-H086955CK89/"
   }
  },
  "blocked": false
