@@ -5,11 +5,6 @@
    "price": "AU$9,945",
    "url": "https://www.hermes.com/au/en/product/halzan-mini-bag-H069523CKCC/"
   },
-  "H088004CC55": {
-   "name": "Jypsiere Mini Bag",
-   "price": "AU$15,140",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
-  },
   "H048263CK3Q": {
    "name": "Plume Mini Bag",
    "price": "AU$12,270",
@@ -100,11 +95,6 @@
    "price": "AU$6,745",
    "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
   },
-  "H088004CC7U": {
-   "name": "Jypsiere Mini Bag",
-   "price": "AU$15,140",
-   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
-  },
   "H085055CKAA": {
    "name": "Medor Bag",
    "price": "AU$18,015",
@@ -190,6 +180,11 @@
    "price": "AU$12,710",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
   },
+  "H088004CC37": {
+   "name": "Jypsiere Mini Bag",
+   "price": "AU$15,140",
+   "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC37/"
+  },
   "H086955CK89": {
    "name": "Sanglons Clutch",
    "price": "AU$14,920",
@@ -199,6 +194,11 @@
    "name": "Herbag Zip 31 Bag",
    "price": "AU$5,395",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
+  },
+  "H083189CKBM": {
+   "name": "Picotin Lock 18 Pocket Bag",
+   "price": "AU$7,405",
+   "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
   }
  },
  "blocked": false
