@@ -90,11 +90,6 @@
    "price": "AU$21,220",
    "url": "https://www.hermes.com/au/en/product/bridon-bag-H087972CKAB/"
   },
-  "H079091CKBZ": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBZ/"
-  },
   "H086410CK18": {
    "name": "Faubourg Express Bag",
    "price": "AU$17,020",
@@ -199,6 +194,11 @@
    "name": "Herbag Zip 31 Bag",
    "price": "AU$5,395",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+  },
+  "H084987CKAB": {
+   "name": "Hermes In The Loop Plush Belt Bag",
+   "price": "AU$12,710",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
   }
  },
  "blocked": false
