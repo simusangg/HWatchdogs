@@ -20,11 +20,6 @@
    "price": "AU$12,270",
    "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
   },
-  "H079091CKAG": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
-  },
   "H083610CKAA": {
    "name": "Steeple 28 Bag",
    "price": "AU$9,175",
@@ -199,6 +194,11 @@
    "name": "Herbag Zip 31 Bag",
    "price": "AU$5,395",
    "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+  },
+  "H084987CKAB": {
+   "name": "Hermes In The Loop Plush Belt Bag",
+   "price": "AU$12,710",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
   }
  },
  "blocked": false
