@@ -65,6 +65,31 @@
    "price": "AU$6,745",
    "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
   },
+  "H087025CC34": {
+   "name": "Petit Tour 34 Bag",
+   "price": "AU$22,100",
+   "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
+  },
+  "H078971CKCV": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+  },
+  "H087095CK37": {
+   "name": "Plume 28 Bag",
+   "price": "AU$17,460",
+   "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
+  },
+  "H084274CCAA": {
+   "name": "Hermes In The Loop 18 Bag",
+   "price": "AU$8,400",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
+  },
+  "H087953CKAG": {
+   "name": "Double Longe Bag",
+   "price": "AU$10,830",
+   "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
+  },
   "H048263CK18": {
    "name": "Plume Mini Bag",
    "price": "AU$12,270",
@@ -160,40 +185,20 @@
    "price": "AU$11,935",
    "url": "https://www.hermes.com/au/en/product/jige-elan-29-touch-clutch-H076258CAAA/"
   },
+  "H084274CKAC": {
+   "name": "Hermes In The Loop 18 Bag",
+   "price": "AU$8,400",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKAC/"
+  },
+  "H087026CK89": {
+   "name": "Petit Tour 34 Bag",
+   "price": "AU$19,670",
+   "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087026CK89/"
+  },
   "H056275CK89": {
    "name": "Evelyne Iii 33 Bag",
    "price": "AU$7,405",
    "url": "https://www.hermes.com/au/en/product/evelyne-iii-33-bag-H056275CK89/"
-  },
-  "H087025CC34": {
-   "name": "Petit Tour 34 Bag",
-   "price": "AU$22,100",
-   "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
-  },
-  "H087953CKAG": {
-   "name": "Double Longe Bag",
-   "price": "AU$10,830",
-   "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
-  },
-  "H087095CK37": {
-   "name": "Plume 28 Bag",
-   "price": "AU$17,460",
-   "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
-  },
-  "H078971CKCV": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,395",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
-  },
-  "H084987CKAB": {
-   "name": "Hermes In The Loop Plush Belt Bag",
-   "price": "AU$12,710",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
-  },
-  "H084274CCAA": {
-   "name": "Hermes In The Loop 18 Bag",
-   "price": "AU$8,400",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
   }
  },
  "blocked": false
