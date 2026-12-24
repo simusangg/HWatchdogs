@@ -10,11 +10,6 @@
    "price": "AU$9,945",
    "url": "https://www.hermes.com/au/en/product/halzan-mini-bag-H069523CKCC/"
   },
-  "H084274CKBW": {
-   "name": "Hermes In The Loop 18 Bag",
-   "price": "AU$8,400",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
-  },
   "H048263CK3Q": {
    "name": "Plume Mini Bag",
    "price": "AU$12,270",
@@ -39,11 +34,6 @@
    "name": "Jypsiere Mini Toile And Cuir Bag",
    "price": "AU$14,255",
    "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CKAA/"
-  },
-  "H084116CCAB": {
-   "name": "Hermes In The Loop 23 Bag",
-   "price": "AU$8,955",
-   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-23-bag-H084116CCAB/"
   },
   "H086394CKAA": {
    "name": "P Tit Arcon Toile And Cuir Bag",
@@ -199,6 +189,16 @@
    "name": "Hermes In The Loop Plush Belt Bag",
    "price": "AU$12,710",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
+  },
+  "H084274CCAA": {
+   "name": "Hermes In The Loop 18 Bag",
+   "price": "AU$8,400",
+   "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
+  },
+  "H086430CCAA": {
+   "name": "Herbag Zip 20 Bag",
+   "price": "AU$4,885",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-20-bag-H086430CCAA/"
   }
  },
  "blocked": false
