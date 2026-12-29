@@ -1,10 +1,5 @@
 {
  "products": {
-  "H085955CKAD": {
-   "name": "Lindy Ii Mini Bag",
-   "price": "AU$16,690",
-   "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085955CKAD/"
-  },
   "H056277CKP0": {
    "name": "Evelyne Iii 29 Bag",
    "price": "AU$6,745",
@@ -199,6 +194,11 @@
    "name": "P Tit Arcon Bag",
    "price": "AU$8,730",
    "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
+  },
+  "H085751CKAA": {
+   "name": "Seau Mousqueton Bag",
+   "price": "AU$15,495",
+   "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   }
  },
  "blocked": false
