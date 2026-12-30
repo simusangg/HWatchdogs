@@ -31,9 +31,9 @@
    "url": "https://www.hermes.com/au/en/product/bridon-bag-H087972CKAB/"
   },
   "H086410CK18": {
-   "name": "Faubourg Express Bag",
+   "name": "Faubourg Express 21 Bag",
    "price": "AU$17,020",
-   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
+   "url": "https://www.hermes.com/au/en/product/faubourg-express-21-bag-H086410CK18/"
   },
   "H084658CK18": {
    "name": "Hermes Della Cavalleria Elan Bag",
@@ -49,11 +49,6 @@
    "name": "Roulis Mini Bag",
    "price": "AU$15,805",
    "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
-  },
-  "H087080CK89": {
-   "name": "Evelyne 16 Sellier Bag",
-   "price": "AU$6,080",
-   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
   },
   "H038587CKDU": {
    "name": "Garden Party 36 Bag",
@@ -141,9 +136,9 @@
    "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
   },
   "H086409CK89": {
-   "name": "Faubourg Express Bag",
+   "name": "Faubourg Express 21 Bag",
    "price": "AU$17,460",
-   "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
+   "url": "https://www.hermes.com/au/en/product/faubourg-express-21-bag-H086409CK89/"
   },
   "H085741CK89": {
    "name": "Neo Medor Clutch",
@@ -199,6 +194,11 @@
    "name": "Seau Mousqueton Bag",
    "price": "AU$15,495",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
+  },
+  "H087987CK18": {
+   "name": "Hermes Videpoches Bag",
+   "price": "AU$5,535",
+   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
   }
  },
  "blocked": false
