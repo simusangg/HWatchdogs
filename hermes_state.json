@@ -40,15 +40,15 @@
    "price": "AU$13,040",
    "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
   },
-  "H056277CKP0": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,745",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CKP0/"
-  },
   "H071205CK89": {
    "name": "Roulis Mini Bag",
    "price": "AU$15,805",
    "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
+  },
+  "H087080CK89": {
+   "name": "Evelyne 16 Sellier Bag",
+   "price": "AU$6,080",
+   "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
   },
   "H038587CKDU": {
    "name": "Garden Party 36 Bag",
@@ -115,20 +115,10 @@
    "price": "AU$8,400",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
   },
-  "H056277CK18": {
-   "name": "Evelyne Iii 29 Bag",
-   "price": "AU$6,745",
-   "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
-  },
   "H084987CKAB": {
    "name": "Hermes In The Loop Plush Belt Bag",
    "price": "AU$12,710",
    "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
-  },
-  "H084267CCAH": {
-   "name": "Herbag Zip 31 Laque Bag",
-   "price": "AU$5,970",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
   },
   "H085055CKAA": {
    "name": "Medor Bag",
@@ -149,11 +139,6 @@
    "name": "Le Petit Sac Bag",
    "price": "AU$13,485",
    "url": "https://www.hermes.com/au/en/product/le-petit-sac-bag-H087968CC89/"
-  },
-  "H086955CC89": {
-   "name": "Sanglons Clutch",
-   "price": "AU$14,920",
-   "url": "https://www.hermes.com/au/en/product/sanglons-clutch-H086955CC89/"
   },
   "H085124CKAA": {
    "name": "Mini Medor Bag",
@@ -195,10 +180,25 @@
    "price": "AU$15,495",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   },
+  "H079092CCAR": {
+   "name": "Herbag Zip 31 Bag",
+   "price": "AU$5,395",
+   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079092CCAR/"
+  },
   "H087987CK18": {
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,535",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
+  },
+  "H087934CKAA": {
+   "name": "Neo Garden Voyage 41 Bredies Bag",
+   "price": "AU$14,590",
+   "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAA/"
+  },
+  "H087934CKAB": {
+   "name": "Neo Garden Voyage 41 Bredies Bag",
+   "price": "AU$14,590",
+   "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
   }
  },
  "blocked": false
