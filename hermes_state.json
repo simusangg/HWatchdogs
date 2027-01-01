@@ -180,11 +180,6 @@
    "price": "AU$16,240",
    "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
   },
-  "H079092CCAR": {
-   "name": "Herbag Zip 31 Bag",
-   "price": "AU$5,440",
-   "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079092CCAR/"
-  },
   "H087987CK18": {
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,790",
@@ -199,6 +194,11 @@
    "name": "Neo Garden Voyage 41 Bredies Bag",
    "price": "AU$14,740",
    "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
+  },
+  "H085760CKAE": {
+   "name": "Hermes Videpoches Bag",
+   "price": "AU$7,210",
+   "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H085760CKAE/"
   }
  },
  "blocked": false
