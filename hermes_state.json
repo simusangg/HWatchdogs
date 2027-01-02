@@ -5,11 +5,6 @@
    "price": "AU$10,450",
    "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
   },
-  "H069523CKCC": {
-   "name": "Halzan Mini Bag",
-   "price": "AU$9,915",
-   "url": "https://www.hermes.com/au/en/product/halzan-mini-bag-H069523CKCC/"
-  },
   "H048263CK3Q": {
    "name": "Plume Mini Bag",
    "price": "AU$12,260",
@@ -199,6 +194,11 @@
    "name": "Hermes Videpoches Bag",
    "price": "AU$5,790",
    "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
+  },
+  "H087934CKAA": {
+   "name": "Neo Garden Voyage 41 Bredies Bag",
+   "price": "AU$14,740",
+   "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAA/"
   }
  },
  "blocked": false
